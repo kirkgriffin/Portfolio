@@ -7,6 +7,7 @@ const certifications = [
   { title: "Cisco Certified Support Technician Networking", year: "2025", image: "/assets/images/cisco-ccst.png", verifyUrl: "https://www.credly.com/badges/bb29fd90-74ef-456e-8f9f-1beb0d0c455f/public_url" },
   { title: "PMI Project Management Ready", year: "2026", image: "/assets/images/pmi-ready.png", verifyUrl: "https://www.credly.com/badges/a239bacb-7a08-4046-9b38-3f65e200de07/public_url" },
   { title: "Information Technology Specialist in Python", year: "2025", image: "/assets/images/it-specialist-python.png", verifyUrl: "https://www.credly.com/badges/70f300f0-ffcc-4d11-9f4f-aa48211fcee0/public_url" },
+  { title: "Information Technology Specialist in Data Analytics", year: "2026", image: "/assets/images/data-analytics.png", verifyUrl: "https://www.credly.com/badges/9c81e144-75af-431b-8080-40ed661ecf49/public_url" },
 ];
 
 function CertificationBadge({ certificate }: { certificate: (typeof certifications)[number] }) {
